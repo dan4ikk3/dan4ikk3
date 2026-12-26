@@ -14,7 +14,7 @@
 
 *«Люблю создавать, ломать и разбираться, почему всё сломалось.»*
 
-[GitHub](https://github.com/dan4ikk3)　·　[Discord: dan4ikk](https://discord.com)
+[GitHub](https://github.com/dan4ikk3)　·　Discord: `dan4ikk`
 
 </div>
 
@@ -99,7 +99,7 @@
 ### ◈ На связи
 
 <a href="https://github.com/dan4ikk3"><img src="https://img.shields.io/badge/GitHub-dan4ikk3-ff2448?style=for-the-badge&logo=github&logoColor=white&labelColor=09090d"/></a>
-<a href="https://discord.com"><img src="https://img.shields.io/badge/Discord-dan4ikk-ff2448?style=for-the-badge&logo=discord&logoColor=white&labelColor=09090d"/></a>
+<img src="https://img.shields.io/badge/Discord-dan4ikk-ff2448?style=for-the-badge&logo=discord&logoColor=white&labelColor=09090d"/>
 
 <br/>
 
