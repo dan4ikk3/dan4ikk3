@@ -1,64 +1,42 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/dan4ikk3/dan4ikk3/main/assets/hero.svg" width="100%" alt="dan4ikk3 — red moon cyberpunk banner"/>
+<img src="https://raw.githubusercontent.com/dan4ikk3/dan4ikk3/main/assets/hero.svg" width="100%" alt="dan4ikk3 — Capri-inspired cyberpunk profile banner"/>
 
 <br/>
 
-<img src="https://img.shields.io/badge/DEVELOPER-C%23%20%2F%20.NET-ff2448?style=for-the-badge&labelColor=09090d" />
-<img src="https://img.shields.io/badge/ENVIRONMENT-LINUX-ff2448?style=for-the-badge&labelColor=09090d" />
-<img src="https://img.shields.io/badge/FOCUS-GAME%20DEV-ff2448?style=for-the-badge&labelColor=09090d" />
-
-<br/><br/>
-
-**Разработчик • Linux • Игры**
-
-*«Люблю создавать, ломать и разбираться, почему всё сломалось.»*
-
-[GitHub](https://github.com/dan4ikk3)　·　Discord: `dan4ikk`
+**Разработчик · Linux · Space Station 14**
 
 </div>
 
----
-
 <table>
 <tr>
-<td width="58%" valign="top">
+<td width="58%" valign="middle">
 
-### ◈ Обо мне
+## Обо мне
 
-Привет! Я **dan4ikk3** — разработчик, которому нравится разбираться в сложных системах, создавать инструменты и работать над игровыми проектами.
+Привет, я **dan4ikk3**. Разрабатываю, разбираюсь в сложных системах и участвую в игровых проектах на базе Space Station 14.
 
-- 🖥️ Разработка на **C# / .NET**
-- 🐧 Linux, автоматизация и системные инструменты
-- 🎮 Разработка и поддержка проектов на базе **Space Station 14**
-- 🧩 Люблю разбираться в чужом коде и доводить идеи до рабочего состояния
+- **Основной стек:** C# / .NET
+- **Также использую:** Lua, Bash
+- **Среда:** Linux
+- **Интересы:** разработка игр, инструменты, инфраструктура и open source
 
 </td>
-<td width="42%" valign="middle" align="center">
-
-<img src="https://raw.githubusercontent.com/dan4ikk3/dan4ikk3/main/assets/side.svg" width="100%" alt="Красная луна и японский город"/>
-
+<td width="42%" align="center">
+<img src="https://raw.githubusercontent.com/dan4ikk3/dan4ikk3/main/assets/side.svg" width="100%" alt="Capri-inspired abstract engram artwork"/>
 </td>
 </tr>
 </table>
 
-### ◈ Технологии и инструменты
+## Навыки
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=cs,lua,bash,dotnet,nginx,sqlite,git,github,figma,blender&theme=dark&perline=5" alt="C#, Lua, Bash, .NET, Nginx, SQLite, Git, GitHub, Figma, Blender"/>
-
-<br/>
-
-<img src="https://img.shields.io/badge/Krita-17171d?style=flat-square&logo=krita&logoColor=ff3456" />
-<img src="https://img.shields.io/badge/Aseprite-17171d?style=flat-square&logo=aseprite&logoColor=ff3456" />
-<img src="https://img.shields.io/badge/Linux-17171d?style=flat-square&logo=linux&logoColor=ff3456" />
+<img src="https://skillicons.dev/icons?i=cs,dotnet,lua,bash,linux,nginx,sqlite,git,github,blender,figma&theme=dark&perline=6" alt="C#, .NET, Lua, Bash, Linux, Nginx, SQLite, Git, GitHub, Blender, Figma"/>
 
 </div>
 
----
-
-### ◈ Избранные проекты
+## Проекты
 
 <table>
 <tr>
@@ -67,42 +45,49 @@
 <img src="https://raw.githubusercontent.com/dan4ikk3/dan4ikk3/main/assets/last-station.svg" width="100%" alt="Last Station"/>
 </a>
 
-**[Ласт Стейшн](https://github.com/dan4ikk3/lust-station)**
+**[Last Station](https://github.com/dan4ikk3/lust-station)**
 
-Игровой проект в духе Space Station 14: разработка, сообщество и развитие собственной игровой среды.
+Проект на базе Space Station 14.
 </td>
 <td width="33%" valign="top">
 <a href="https://github.com/dan4ikk3/fish-station">
 <img src="https://raw.githubusercontent.com/dan4ikk3/dan4ikk3/main/assets/fish-station.svg" width="100%" alt="Fish Station"/>
 </a>
 
-**[Рыбья станция](https://github.com/dan4ikk3/fish-station)**
+**[Fish Station](https://github.com/dan4ikk3/fish-station)**
 
-Разработка и поддержка игрового проекта на базе SS14.
+Разработка и поддержка проекта SS14.
 </td>
 <td width="33%" valign="top">
 <a href="https://github.com/dan4ikk3/sunrise-station">
 <img src="https://raw.githubusercontent.com/dan4ikk3/dan4ikk3/main/assets/sunrise.svg" width="100%" alt="Sunrise"/>
 </a>
 
-**[Санрайз](https://github.com/dan4ikk3/sunrise-station)**
+**[Sunrise](https://github.com/dan4ikk3/sunrise-station)**
 
-Ролевая игра на платформе Space Station 14.
+Ролевая игровая платформа Space Station 14.
 </td>
 </tr>
 </table>
 
----
+## GitHub
 
 <div align="center">
 
-### ◈ На связи
-
-<a href="https://github.com/dan4ikk3"><img src="https://img.shields.io/badge/GitHub-dan4ikk3-ff2448?style=for-the-badge&logo=github&logoColor=white&labelColor=09090d"/></a>
-<img src="https://img.shields.io/badge/Discord-dan4ikk-ff2448?style=for-the-badge&logo=discord&logoColor=white&labelColor=09090d"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=dan4ikk3&show_icons=true&hide_border=true&bg_color=090812&title_color=ff42ad&text_color=e8dff0&icon_color=00efad&ring_color=ff42ad" alt="GitHub statistics"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=dan4ikk3&layout=compact&hide_border=true&bg_color=090812&title_color=ff42ad&text_color=e8dff0" alt="Most used languages"/>
 
 <br/>
 
-<sub>また、会おう。 — До встречи.</sub>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=dan4ikk3&bg_color=090812&color=e8dff0&line=ff42ad&point=00efad&area=true&hide_border=true" width="100%" alt="GitHub contribution graph"/>
+
+</div>
+
+## Связь
+
+<div align="center">
+
+<a href="https://github.com/dan4ikk3"><img src="https://img.shields.io/badge/GitHub-dan4ikk3-ff42ad?style=for-the-badge&logo=github&logoColor=white&labelColor=090812" alt="GitHub"/></a>
+<img src="https://img.shields.io/badge/Discord-dan4ikk-00efad?style=for-the-badge&logo=discord&logoColor=white&labelColor=090812" alt="Discord"/>
 
 </div>
